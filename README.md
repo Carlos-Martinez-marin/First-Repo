@@ -1,8 +1,8 @@
-![Primer repositorio](cabecera.svg)
+![Índice de proyectos](cabecera.svg)
 
-# Primer repositorio
+# Índice de proyectos
 
-Repositorio inicial de práctica con Git y GitHub. Sirve como índice de los proyectos que he desarrollado y documentado.
+Índice de proyectos de investigación defensiva, automatización con IA y análisis de datos.
 
 ## Proyectos
 
